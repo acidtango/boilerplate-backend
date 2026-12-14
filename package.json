@@ -23,7 +23,7 @@
     "@aws-sdk/client-sqs": "3.1189.0",
     "@hono/node-server": "1.19.18",
     "@hono/swagger-ui": "0.6.1",
-    "hono": "4.13.16",
+    "hono": "4.13.27",
     "hono-openapi": "1.6.0",
     "inversify": "6.2.2",
     "mongodb": "7.6.0",
