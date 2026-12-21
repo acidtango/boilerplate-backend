@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  hono: 4.13.16
+  hono: 4.13.27
 
 importers:
 
@@ -16,16 +16,16 @@ importers:
         version: 3.1189.0
       '@hono/node-server':
         specifier: 1.19.18
-        version: 1.19.18(hono@4.13.16)
+        version: 1.19.18(hono@4.13.27)
       '@hono/swagger-ui':
         specifier: 0.6.1
-        version: 0.6.1(hono@4.13.16)
+        version: 0.6.1(hono@4.13.27)
       hono:
-        specifier: 4.13.16
-        version: 4.13.16
+        specifier: 4.13.27
+        version: 4.13.27
       hono-openapi:
         specifier: 1.6.0
-        version: 1.6.0(hono@4.13.16)(zod-openapi@4.2.4(zod@3.25.76))(zod@3.25.76)
+        version: 1.6.0(hono@4.13.27)(zod-openapi@4.2.4(zod@3.25.76))(zod@3.25.76)
       inversify:
         specifier: 6.2.2
         version: 6.2.2(reflect-metadata@0.2.2)
@@ -351,18 +351,18 @@ packages:
     resolution: {integrity: sha512-609kppIP9GITS+EwPyB6Kiq8z2yXONaYD1VHpo7MMP9celRJYbkFr9KakJncHwK0EK/XYtlogqmrLchDv5HX5w==}
     engines: {node: '>=18.14.1'}
     peerDependencies:
-      hono: 4.13.16
+      hono: 4.13.27
 
   '@hono/standard-validator@0.4.0':
     resolution: {integrity: sha512-MxOm1asDh9j7c1D0KiWwppSbFgAQxTRO4YEhjMrJn3lF1BIcXenPdgjSGKDRfQmZdaTaMA8slQLETgVOKyJxFw==}
     peerDependencies:
       '@standard-schema/spec': ^1.0.0
-      hono: 4.13.16
+      hono: 4.13.27
 
   '@hono/swagger-ui@0.6.1':
     resolution: {integrity: sha512-sJTvldu1GPeEPfyeLG7gRj+W4vEuD+JDi+JjJ3TJs/DvMUtBLs0KJO5yokGegWWdy5qrbdnQGekbhgNRmPmYKQ==}
     peerDependencies:
-      hono: 4.13.16
+      hono: 4.13.27
 
   '@inversifyjs/common@1.4.0':
     resolution: {integrity: sha512-qfRJ/3iOlCL/VfJq8+4o5X4oA14cZSBbpAmHsYj8EsIit1xDndoOl0xKOyglKtQD4u4gdNVxMHx4RWARk/I4QA==}
@@ -852,10 +852,10 @@ packages:
   hono-openapi@1.6.0:
     resolution: {integrity: sha512-KeJlG8IcpLk0jDFFbHUBrTs4v4fom1dCYpD5O3gPwJ1Sga63e6NOtT5Gmm0oVfNOLtwwHXcHBpk91MksLm0qZw==}
     peerDependencies:
-      hono: 4.13.16
+      hono: 4.13.27
 
-  hono@4.13.16:
-    resolution: {integrity: sha512-AOLOEhvrV+iH92xXCnFr/5+3KjPKcI3xP63XJtX5spAnkznPdHijlIsUTpi7/9EhWqrTCekw5c5zh1K+YsVw7A==}
+  hono@4.13.27:
+    resolution: {integrity: sha512-5C6wX4P3eIpQpE7bLNu5ED904q9OrKPP4DkXBlu/PAW20332ttTi/bbZF9j5PC60g7jkSxe6BOzkB6XLciq2mQ==}
     engines: {node: '>=16.9.0'}
 
   inversify@6.2.2:
@@ -1433,18 +1433,18 @@ snapshots:
   '@esbuild/win32-x64@0.28.1':
     optional: true
 
-  '@hono/node-server@1.19.18(hono@4.13.16)':
+  '@hono/node-server@1.19.18(hono@4.13.27)':
     dependencies:
-      hono: 4.13.16
+      hono: 4.13.27
 
-  '@hono/standard-validator@0.4.0(@standard-schema/spec@1.1.0)(hono@4.13.16)':
+  '@hono/standard-validator@0.4.0(@standard-schema/spec@1.1.0)(hono@4.13.27)':
     dependencies:
       '@standard-schema/spec': 1.1.0
-      hono: 4.13.16
+      hono: 4.13.27
 
-  '@hono/swagger-ui@0.6.1(hono@4.13.16)':
+  '@hono/swagger-ui@0.6.1(hono@4.13.27)':
     dependencies:
-      hono: 4.13.16
+      hono: 4.13.27
 
   '@inversifyjs/common@1.4.0': {}
 
@@ -1767,14 +1767,14 @@ snapshots:
 
   help-me@5.0.0: {}
 
-  hono-openapi@1.6.0(hono@4.13.16)(zod-openapi@4.2.4(zod@3.25.76))(zod@3.25.76):
+  hono-openapi@1.6.0(hono@4.13.27)(zod-openapi@4.2.4(zod@3.25.76))(zod@3.25.76):
     dependencies:
-      '@hono/standard-validator': 0.4.0(@standard-schema/spec@1.1.0)(hono@4.13.16)
+      '@hono/standard-validator': 0.4.0(@standard-schema/spec@1.1.0)(hono@4.13.27)
       '@standard-community/standard-json': 0.4.1(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(zod@3.25.76)
       '@standard-community/standard-openapi': 0.2.12(@standard-community/standard-json@0.4.1(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(zod@3.25.76))(@standard-schema/spec@1.1.0)(openapi-types@12.1.3)(zod-openapi@4.2.4(zod@3.25.76))(zod@3.25.76)
       '@standard-schema/spec': 1.1.0
       '@types/json-schema': 7.0.15
-      hono: 4.13.16
+      hono: 4.13.27
       openapi-types: 12.1.3
     transitivePeerDependencies:
       - '@valibot/to-json-schema'
@@ -1787,7 +1787,7 @@ snapshots:
       - zod-openapi
       - zod-to-json-schema
 
-  hono@4.13.16: {}
+  hono@4.13.27: {}
 
   inversify@6.2.2(reflect-metadata@0.2.2):
     dependencies:
